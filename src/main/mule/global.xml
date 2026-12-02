@@ -18,7 +18,7 @@ http://www.mulesoft.org/schema/mule/sap http://www.mulesoft.org/schema/mule/sap/
             <sap:extended-properties>
                 <sap:extended-property key="jco.client.mshost" value="${zuul::sap.host}"/>
                 <sap:extended-property key="jco.client.msserv" value="${zuul::sap.port}"/>
-                <sap:extended-property key="jco.client.group"  value="${zuul::sap.logon.group}"/>
+                <sap:extended-property key="jco.client.group" value="${zuul::sap.logon.group}"/>
             </sap:extended-properties>
             <sap:message-server
                 host="${zuul::sap.host}"
